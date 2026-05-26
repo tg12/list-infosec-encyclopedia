@@ -364,6 +364,7 @@ This is an ongoing compilation of resources we have found helpful and tools we u
 
 ### Clearnet Exploit Databases
   - Exploit-DB (https://www.exploit-db.com/)
+  - CVE PoC Search (https://labs.jamessawyer.co.uk/cves/) - Search public GitHub proof-of-concept repositories by CVE identifier.
   - 0day.today (https://0day.today/)
   - Packet Storm Security (https://packetstormsecurity.com/)
   - Awesome CVE PoC (https://github.com/qazbnm456/awesome-cve-poc)
